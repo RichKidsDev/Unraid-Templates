@@ -2,7 +2,7 @@
 <Container version="2">
   <Name>immich-folio</Name>
   <Repository>ghcr.io/ralksta/immich-folio:latest</Repository>
-  <Registry>ghcr.io/ralksta/immich-folio</Registry>
+  <Registry>https://github.com/phareworks/immich-folio/pkgs/container/immich-folio</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
